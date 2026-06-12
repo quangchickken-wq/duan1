@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Cá Nhân</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #141e30, #243b55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .card {
+      width: 360px;
+      padding: 30px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.12);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(14px);
+      text-align: center;
+    }
+
+    .avatar {
+      width: 115px;
+      height: 115px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid rgba(255, 255, 255, 0.8);
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+
+    .job {
+      color: #ffd166;
+      margin-bottom: 18px;
+      font-weight: bold;
+    }
+
+    .quote {
+      font-size: 15px;
+      line-height: 1.6;
+      opacity: 0.9;
+      margin-bottom: 22px;
+    }
+
+    .info {
+      text-align: left;
+      margin: 20px 0;
+    }
+
+    .info p {
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.15);
+      font-size: 14px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      background: #ffd166;
+      color: #1b1b1b;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.25s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(255, 209, 102, 0.35);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img class="avatar" src="https://i.pravatar.cc/300" alt="Avatar">
+
+    <h1>Quang Chickken</h1>
+    <p class="job">Developer / Game Modder</p>
+
+    <p class="quote">
+      “Không cần đi nhanh hơn người khác, chỉ cần hôm nay tốt hơn hôm qua.”
+    </p>
+
+    <div class="info">
+      <p>📍 Việt Nam</p>
+      <p>💻 chuyên AI trí tuệ nhân tạo codeding</p>
+      <p>🎯 Mục tiêu: Tạo ra sản phẩm có giá trị</p>
+      <p>🔥 Niềm tin: Kiên trì sẽ thắng</p>
+    </div>
+
+    <a class="btn" href="#">Kết nối với tôi</a>
+  </div>
+
+</body>
+</html>
